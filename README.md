@@ -1,10 +1,6 @@
-
 🐱 土拨猫-智能表单填写助手 2026.08.05.v01
 
 使用教程
-
-
-<img width="828" height="509" alt="屏幕截图 2026-12-26 002347" src="https://github.com/user-attachments/assets/38a53a2a-1ecb-43eb-b2d9-f349c6ef6de0" />
 
 
 📌 一、软件简介
