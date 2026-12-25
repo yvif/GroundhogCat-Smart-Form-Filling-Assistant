@@ -1,0 +1,434 @@
+{
+  "version": "1.0",
+  "exportedAt": "2026-12-25T16:32:33.296Z",
+  "fields": [
+    {
+      "label": "一、模式、玩家基础（1-15）",
+      "value": "@p 最近玩家，@s 自己，@a 全部玩家，@e 所有实体"
+    },
+    {
+      "label": "1. 生存模式",
+      "value": "/gamemode survival @s"
+    },
+    {
+      "label": "2. 创造模式",
+      "value": "/gamemode creative @s"
+    },
+    {
+      "label": "3. 冒险模式",
+      "value": "/gamemode adventure @s"
+    },
+    {
+      "label": "4. 旁观模式",
+      "value": "/gamemode spectator @s"
+    },
+    {
+      "label": "5. 传送到坐标",
+      "value": "/tp @s 0 100 0"
+    },
+    {
+      "label": "6. 传送到最近玩家",
+      "value": "/tp @s @p"
+    },
+    {
+      "label": "7. 设置自己重生点",
+      "value": "/spawnpoint @s"
+    },
+    {
+      "label": "8. 设置世界出生点",
+      "value": "/setworldspawn"
+    },
+    {
+      "label": "9. 清空自己背包",
+      "value": "/clear @s"
+    },
+    {
+      "label": "10. 清除背包钻石",
+      "value": "/clear @s diamond"
+    },
+    {
+      "label": "11. 自杀",
+      "value": "/kill @s"
+    },
+    {
+      "label": "12. 清除全部掉落物",
+      "value": "/kill @e[type=item]"
+    },
+    {
+      "label": "13. 清除所有苦力怕",
+      "value": "/kill @e[type=creeper]"
+    },
+    {
+      "label": "14. 查看在线玩家",
+      "value": "/list"
+    },
+    {
+      "label": "15. 给玩家管理员权限",
+      "value": "/op Steve"
+    },
+    {
+      "label": "二、时间、天气、游戏规则（16-30）",
+      "value": ""
+    },
+    {
+      "label": "16. 设置白天",
+      "value": "/time set day"
+    },
+    {
+      "label": "17. 设置夜晚",
+      "value": "/time set night"
+    },
+    {
+      "label": "18. 中午",
+      "value": "/time set noon"
+    },
+    {
+      "label": "19. 午夜",
+      "value": "/time set midnight"
+    },
+    {
+      "label": "20. 时间增加1000",
+      "value": "/time add 1000"
+    },
+    {
+      "label": "21. 晴天",
+      "value": "/weather clear"
+    },
+    {
+      "label": "22. 下雨",
+      "value": "/weather rain"
+    },
+    {
+      "label": "23. 雷暴",
+      "value": "/weather thunder"
+    },
+    {
+      "label": "24. 死亡不掉落",
+      "value": "/gamerule keepInventory true"
+    },
+    {
+      "label": "25. 停止时间流动",
+      "value": "/gamerule doDaylightCycle false"
+    },
+    {
+      "label": "26. 怪物不破坏方块（苦力怕不炸地形）",
+      "value": "/gamerule mobGriefing false"
+    },
+    {
+      "label": "27. 火不蔓延、不烧毁",
+      "value": "/gamerule doFireTick false"
+    },
+    {
+      "label": "28. 关闭自然回血",
+      "value": "/gamerule naturalRegeneration false"
+    },
+    {
+      "label": "29. 关闭死亡提示",
+      "value": "/gamerule showDeathMessages false"
+    },
+    {
+      "label": "30. 禁止生物生成",
+      "value": "/gamerule doMobSpawning false"
+    },
+    {
+      "label": "三、给予物品、附魔（31-45）",
+      "value": ""
+    },
+    {
+      "label": "31. 给自己64钻石",
+      "value": "/give @s diamond 64"
+    },
+    {
+      "label": "32. 钻石块",
+      "value": "/give @s diamond_block 64"
+    },
+    {
+      "label": "33. 下界合金锭",
+      "value": "/give @s netherite_ingot 64"
+    },
+    {
+      "label": "34. 附魔金苹果",
+      "value": "/give @s enchanted_golden_apple 16"
+    },
+    {
+      "label": "35. 末影珍珠",
+      "value": "/give @s ender_pearl 64"
+    },
+    {
+      "label": "36. 潜影盒",
+      "value": "/give @s shulker_box"
+    },
+    {
+      "label": "37. 鞘翅",
+      "value": "/give @s elytra"
+    },
+    {
+      "label": "38. 烟花火箭",
+      "value": "/give @s firework_rocket 64"
+    },
+    {
+      "label": "39. 不死图腾",
+      "value": "/give @s totem_of_undying"
+    },
+    {
+      "label": "40. 手里武器锋利5",
+      "value": "/enchant @s sharpness 5"
+    },
+    {
+      "label": "41. 耐久3",
+      "value": "/enchant @s unbreaking 3"
+    },
+    {
+      "label": "42. 经验修补",
+      "value": "/enchant @s mending"
+    },
+    {
+      "label": "43. 效率5",
+      "value": "/enchant @s efficiency 5"
+    },
+    {
+      "label": "44. 时运3",
+      "value": "/enchant @s fortune 3"
+    },
+    {
+      "label": "45. 保护4",
+      "value": "/enchant @s protection 4"
+    },
+    {
+      "label": "四、状态效果 effect（46-60）",
+      "value": ""
+    },
+    {
+      "label": "46. 速度2，60秒",
+      "value": "/effect give @s speed 60 2"
+    },
+    {
+      "label": "47. 跳跃提升2",
+      "value": "/effect give @s jump_boost 60 2"
+    },
+    {
+      "label": "48. 夜视5分钟",
+      "value": "/effect give @s night_vision 300 1"
+    },
+    {
+      "label": "49. 抗火",
+      "value": "/effect give @s fire_resistance 300 1"
+    },
+    {
+      "label": "50. 水下呼吸",
+      "value": "/effect give @s water_breathing 300 1"
+    },
+    {
+      "label": "51. 力量2",
+      "value": "/effect give @s strength 60 2"
+    },
+    {
+      "label": "52. 生命恢复",
+      "value": "/effect give @s regeneration 60 2"
+    },
+    {
+      "label": "53. 伤害吸收",
+      "value": "/effect give @s absorption 60 4"
+    },
+    {
+      "label": "54. 缓慢下落",
+      "value": "/effect give @s slow_falling 120 1"
+    },
+    {
+      "label": "55. 幸运",
+      "value": "/effect give @s luck 600 1"
+    },
+    {
+      "label": "56. 急迫",
+      "value": "/effect give @s haste 60 2"
+    },
+    {
+      "label": "57. 饱和",
+      "value": "/effect give @s saturation 60 1"
+    },
+    {
+      "label": "58. 隐身",
+      "value": "/effect give @s invisibility 120 1"
+    },
+    {
+      "label": "59. 清除自己所有效果",
+      "value": "/effect clear @s"
+    },
+    {
+      "label": "60. 清除所有人效果",
+      "value": "/effect clear @a"
+    },
+    {
+      "label": "五、召唤生物 summon（61-75）",
+      "value": ""
+    },
+    {
+      "label": "61. 召唤僵尸",
+      "value": "/summon zombie ~ ~1 ~"
+    },
+    {
+      "label": "62. 骷髅",
+      "value": "/summon skeleton ~ ~1 ~"
+    },
+    {
+      "label": "63. 苦力怕",
+      "value": "/summon creeper ~ ~1 ~"
+    },
+    {
+      "label": "64. 蜘蛛",
+      "value": "/summon spider ~ ~1 ~"
+    },
+    {
+      "label": "65. 末影人",
+      "value": "/summon enderman ~ ~1 ~"
+    },
+    {
+      "label": "66. 烈焰人",
+      "value": "/summon blaze ~ ~1 ~"
+    },
+    {
+      "label": "67. 恶魂",
+      "value": "/summon ghast ~ ~1 ~"
+    },
+    {
+      "label": "68. 猪灵",
+      "value": "/summon piglin ~ ~1 ~"
+    },
+    {
+      "label": "69. 监守者",
+      "value": "/summon warden ~ ~1 ~"
+    },
+    {
+      "label": "70. 末影龙",
+      "value": "/summon ender_dragon ~ ~60 ~"
+    },
+    {
+      "label": "71. 凋灵",
+      "value": "/summon wither ~ ~5 ~"
+    },
+    {
+      "label": "72. 村民",
+      "value": "/summon villager ~ ~1 ~"
+    },
+    {
+      "label": "73. 铁傀儡",
+      "value": "/summon iron_golem ~ ~1 ~"
+    },
+    {
+      "label": "74. 马",
+      "value": "/summon horse ~ ~1 ~"
+    },
+    {
+      "label": "75. 船",
+      "value": "/summon oak_boat ~ ~1 ~"
+    },
+    {
+      "label": "六、方块、填充、克隆（76-85）",
+      "value": ""
+    },
+    {
+      "label": "76. 当前位置放石头",
+      "value": "/setblock ~ ~ ~ stone"
+    },
+    {
+      "label": "77. 清空当前方块",
+      "value": "/setblock ~ ~ ~ air"
+    },
+    {
+      "label": "78. 填充石头区域",
+      "value": "/fill ~-5 ~-1 ~-5 ~5 ~5 ~5 stone"
+    },
+    {
+      "label": "79. 清空一块区域",
+      "value": "/fill ~-5 ~-1 ~-5 ~5 ~5 ~5 air"
+    },
+    {
+      "label": "80. 填充玻璃",
+      "value": "/fill ~-5 ~-1 ~-5 ~5 ~5 ~5 glass"
+    },
+    {
+      "label": "81. 复制方块区域",
+      "value": "/clone ~ ~ ~ ~5 ~5 ~5 ~10 ~ ~"
+    },
+    {
+      "label": "82. 过滤复制",
+      "value": "/clone ~ ~ ~ ~5 ~5 ~5 ~10 ~ ~ filtered stone"
+    },
+    {
+      "label": "83. 用橡木木板做立方体",
+      "value": "/fill ~-5 ~-5 ~-5 ~5 ~5 ~5 oak_planks"
+    },
+    {
+      "label": "84. 生成水池",
+      "value": "/fill ~-3 ~-1 ~-3 ~3 ~-1 ~3 water"
+    },
+    {
+      "label": "85. 岩浆柱",
+      "value": "/fill ~ ~ ~ ~ ~10 ~ lava"
+    },
+    {
+      "label": "七、定位、经验、消息、其他（86-100）",
+      "value": ""
+    },
+    {
+      "label": "86. 定位最近村庄",
+      "value": "/locate structure #minecraft:village"
+    },
+    {
+      "label": "87. 定位要塞",
+      "value": "/locate structure stronghold"
+    },
+    {
+      "label": "88. 远古城市",
+      "value": "/locate structure ancient_city"
+    },
+    {
+      "label": "89. 林地府邸",
+      "value": "/locate structure mansion"
+    },
+    {
+      "label": "90. 猪灵堡垒",
+      "value": "/locate structure bastion_remnant"
+    },
+    {
+      "label": "91. 给自己100经验",
+      "value": "/xp add @s 100 points"
+    },
+    {
+      "label": "92. 直接升10级",
+      "value": "/xp add @s 10 levels"
+    },
+    {
+      "label": "93. 清空自己经验",
+      "value": "/xp set @s 0 points"
+    },
+    {
+      "label": "94. 公屏发言",
+      "value": "/say 大家好"
+    },
+    {
+      "label": "95. 私聊最近玩家",
+      "value": "/msg @p 私聊消息"
+    },
+    {
+      "label": "96. 屏幕大字标题",
+      "value": "/title @s title {\"text\":\"提示\"}"
+    },
+    {
+      "label": "97. 给自己添加标签",
+      "value": "/tag @s add test"
+    },
+    {
+      "label": "98. 删除标签",
+      "value": "/tag @s remove test"
+    },
+    {
+      "label": "99. 重载数据包、战利品表",
+      "value": "/reload"
+    },
+    {
+      "label": "100. 解锁全部合成配方",
+      "value": "/recipe give @s *"
+    }
+  ]
+}
